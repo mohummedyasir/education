@@ -22,8 +22,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Build site
         run: npm run build
+      - name: Rewrite paths for project-page subpath
+        run: |
+          BASE="${{ steps.pages.outputs.base_path }}"
+          echo "Base path: '$BASE'"
+          if [ -n "$BASE" ] && [ "$BASE" != "/" ]; then
+            # Prefix root-absolute href/src/action attributes with the base path.
+            # Leaves https://, mailto:, tel: and #anchor URLs untouched.
+            find dist -name '*.html' -exec sed -i -E "s#(href|src|action)=\"/#\\1=\"$BASE/#g" {} +
+            # Fix web manifest internal references
+            sed -i -E "s#\"/assets/#\"$BASE/assets/#g; s#\"start_url\": \"/\"#\"start_url\": \"$BASE/\"#" dist/site.webmanifest || true
+          fi
+          # A project page is served from github.io/<repo>/, so drop the custom-domain CNAME.
+          rm -f dist/CNAME
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
