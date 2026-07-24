@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.local
+.vercel
+.netlify
+dist-standalone/
+preview-*.png
+final-*.png
+final-*.jpg
+live-*.jpg

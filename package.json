@@ -1,0 +1,27 @@
+{
+  "name": "eduenlist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EduEnlist — the Gulf region's education job board. SEO-optimized static site.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs",
+    "standalone": "node scripts/standalone.mjs"
+  },
+  "keywords": [
+    "education jobs",
+    "teaching jobs",
+    "gulf jobs",
+    "international school jobs",
+    "UAE",
+    "Saudi Arabia",
+    "job board"
+  ],
+  "author": "Business Umbrella",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18"
+  }
+}

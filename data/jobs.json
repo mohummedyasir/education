@@ -1,0 +1,436 @@
+[
+  {
+    "id": "edu-1001",
+    "title": "Primary Class Teacher (British Curriculum)",
+    "specialty": "teaching",
+    "country": "united-arab-emirates",
+    "city": "Dubai",
+    "organization": "Falcon British Academy",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-20",
+    "validThrough": "2026-09-30",
+    "salaryMin": 11000,
+    "salaryMax": 15000,
+    "salaryCurrency": "AED",
+    "salaryUnit": "MONTH",
+    "featured": true,
+    "summary": "Teach KS1/KS2 in an outstanding KHDA-rated British school in Dubai. UK QTS or equivalent and UAE Teacher Licence eligibility required.",
+    "responsibilities": [
+      "Plan and deliver engaging lessons aligned to the National Curriculum for England.",
+      "Assess, track and report on pupil progress against age-related expectations.",
+      "Create a positive, inclusive and well-managed classroom environment.",
+      "Work closely with the year team, phase leader and parents."
+    ],
+    "requirements": [
+      "Recognised teaching qualification (QTS, PGCE, B.Ed or equivalent).",
+      "Minimum 2 years' primary teaching experience.",
+      "Experience of the English National Curriculum.",
+      "Eligibility for the UAE Teacher Licence (UTL); attested degree preferred."
+    ],
+    "benefits": "Tax-free salary, furnished accommodation or allowance, annual flights, medical insurance and discounted tuition for your children."
+  },
+  {
+    "id": "edu-1002",
+    "title": "Secondary Mathematics Teacher",
+    "specialty": "teaching",
+    "country": "saudi-arabia",
+    "city": "Riyadh",
+    "organization": "Vision International School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-19",
+    "validThrough": "2026-10-15",
+    "salaryMin": 12000,
+    "salaryMax": 16000,
+    "salaryCurrency": "SAR",
+    "salaryUnit": "MONTH",
+    "featured": true,
+    "summary": "Teach IGCSE and A-Level Mathematics at a leading international school in Riyadh. ETEC licensing supported for eligible candidates.",
+    "responsibilities": [
+      "Deliver high-quality Mathematics lessons across KS3, IGCSE and A-Level.",
+      "Prepare students for Cambridge/Edexcel examinations.",
+      "Use data to raise attainment and close learning gaps.",
+      "Contribute to enrichment, clubs and the wider life of the school."
+    ],
+    "requirements": [
+      "Bachelor's degree in Mathematics or a related field plus a teaching qualification.",
+      "Minimum 3 years' secondary experience teaching to IGCSE/A-Level.",
+      "Strong subject knowledge and exam-board familiarity.",
+      "ETEC teacher licence or willingness to obtain it."
+    ],
+    "benefits": "Tax-free salary, housing allowance, annual airfare, medical cover and end-of-service gratuity."
+  },
+  {
+    "id": "edu-1003",
+    "title": "Head of Secondary (Vice Principal)",
+    "specialty": "leadership",
+    "country": "qatar",
+    "city": "Doha",
+    "organization": "Cambridge Gulf School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-17",
+    "validThrough": "2026-11-01",
+    "salaryMin": 32000,
+    "salaryMax": 42000,
+    "salaryCurrency": "QAR",
+    "salaryUnit": "MONTH",
+    "featured": true,
+    "summary": "Lead the secondary phase of a growing British school in Doha. Drive teaching quality, outcomes and staff development across KS3–KS5.",
+    "responsibilities": [
+      "Provide strategic and day-to-day leadership of the secondary phase.",
+      "Line-manage heads of department and monitor teaching and learning.",
+      "Own examination outcomes, tracking and intervention.",
+      "Support the Principal on school improvement and MOEHE compliance."
+    ],
+    "requirements": [
+      "Proven senior leadership experience (Head of School/VP/Head of Secondary).",
+      "NPQH or equivalent leadership qualification desirable.",
+      "Strong track record of improving outcomes in an international setting.",
+      "Master's degree preferred; attested qualifications required."
+    ],
+    "benefits": "Senior tax-free package, villa or housing allowance, annual flights for family, medical insurance and full tuition for two children."
+  },
+  {
+    "id": "edu-1004",
+    "title": "EYFS / KG Teacher",
+    "specialty": "early-years",
+    "country": "united-arab-emirates",
+    "city": "Abu Dhabi",
+    "organization": "Gulf International School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-16",
+    "validThrough": "2026-09-30",
+    "salaryMin": 9500,
+    "salaryMax": 13000,
+    "salaryCurrency": "AED",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Nurture our youngest learners in a play-based EYFS setting in Abu Dhabi. ADEK-approved school with excellent facilities.",
+    "responsibilities": [
+      "Plan and deliver a play-based EYFS curriculum.",
+      "Observe, assess and record children's development.",
+      "Build warm relationships with children and parents.",
+      "Create a safe, stimulating and inclusive learning environment."
+    ],
+    "requirements": [
+      "Early Years teaching qualification (EYFS specialism preferred).",
+      "Minimum 2 years' early-years experience.",
+      "Understanding of the EYFS framework and continuous provision.",
+      "ADEK/UAE Teacher Licence eligibility."
+    ],
+    "benefits": "Tax-free salary, accommodation allowance, annual flights, medical insurance and professional development."
+  },
+  {
+    "id": "edu-1005",
+    "title": "University Lecturer in Computer Science",
+    "specialty": "higher-education",
+    "country": "saudi-arabia",
+    "city": "Jeddah",
+    "organization": "Al Noor University",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-15",
+    "validThrough": "2026-12-01",
+    "salaryMin": 18000,
+    "salaryMax": 26000,
+    "salaryCurrency": "SAR",
+    "salaryUnit": "MONTH",
+    "featured": true,
+    "summary": "Teach undergraduate and postgraduate Computer Science and contribute to research at a fast-growing private university in Jeddah.",
+    "responsibilities": [
+      "Deliver lectures, tutorials and labs across the CS programme.",
+      "Supervise student projects and dissertations.",
+      "Publish research and pursue external funding.",
+      "Contribute to curriculum development and accreditation."
+    ],
+    "requirements": [
+      "PhD in Computer Science or a closely related discipline.",
+      "University teaching experience and a record of publications.",
+      "Specialism in AI, data science, cybersecurity or software engineering desirable.",
+      "Attested doctoral qualification."
+    ],
+    "benefits": "Tax-free salary, housing and transport allowances, annual flights, medical cover and research support."
+  },
+  {
+    "id": "edu-1006",
+    "title": "SEN / Learning Support Teacher",
+    "specialty": "special-education",
+    "country": "united-arab-emirates",
+    "city": "Sharjah",
+    "organization": "Vision International School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-14",
+    "validThrough": "2026-10-31",
+    "salaryMin": 10000,
+    "salaryMax": 14000,
+    "salaryCurrency": "AED",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Support students of determination with individual education plans in an inclusive SPEA-regulated school in Sharjah.",
+    "responsibilities": [
+      "Assess needs and design individual education plans (IEPs).",
+      "Deliver targeted 1:1 and small-group interventions.",
+      "Coach class teachers on inclusive strategies and differentiation.",
+      "Liaise with parents, therapists and the inclusion team."
+    ],
+    "requirements": [
+      "Teaching qualification with a SEN/inclusion specialism.",
+      "Experience supporting a range of additional needs.",
+      "Knowledge of inclusive-education best practice.",
+      "UAE Teacher Licence eligibility."
+    ],
+    "benefits": "Tax-free salary, housing allowance, annual flights, medical insurance and CPD budget."
+  },
+  {
+    "id": "edu-1007",
+    "title": "Teaching Assistant (Primary)",
+    "specialty": "support-admin",
+    "country": "kuwait",
+    "city": "Kuwait City",
+    "organization": "Falcon British Academy",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-13",
+    "validThrough": "2026-09-30",
+    "salaryMin": 350,
+    "salaryMax": 480,
+    "salaryCurrency": "KWD",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Support primary teaching and learning in a British-curriculum school in Kuwait City. Ideal first step into international education.",
+    "responsibilities": [
+      "Support the class teacher with lesson preparation and delivery.",
+      "Work with individuals and small groups to support learning.",
+      "Help maintain a safe, tidy and engaging classroom.",
+      "Assist with supervision, displays and administrative tasks."
+    ],
+    "requirements": [
+      "Bachelor's degree or recognised TA/CACHE qualification.",
+      "Experience working with primary-age children.",
+      "Patient, reliable and a strong team player.",
+      "Attested degree for residency processing."
+    ],
+    "benefits": "Tax-free salary, accommodation support, annual flight and medical insurance."
+  },
+  {
+    "id": "edu-1008",
+    "title": "Secondary Science Teacher (Physics)",
+    "specialty": "teaching",
+    "country": "qatar",
+    "city": "Doha",
+    "organization": "Gulf International School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-12",
+    "validThrough": "2026-10-31",
+    "salaryMin": 14000,
+    "salaryMax": 18000,
+    "salaryCurrency": "QAR",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Teach Physics to IGCSE and IB Diploma level at a well-established international school in Doha.",
+    "responsibilities": [
+      "Deliver engaging Physics lessons across secondary and sixth form.",
+      "Prepare students for IGCSE and IB DP examinations.",
+      "Run practicals safely and develop investigative skills.",
+      "Contribute to STEM enrichment and university guidance."
+    ],
+    "requirements": [
+      "Degree in Physics or related subject plus a teaching qualification.",
+      "Experience teaching IGCSE and ideally IB DP Physics.",
+      "Strong classroom management and subject passion.",
+      "Attested qualifications for MOEHE approval."
+    ],
+    "benefits": "Tax-free salary, housing allowance, annual flights, medical cover and gratuity."
+  },
+  {
+    "id": "edu-1009",
+    "title": "Primary Principal",
+    "specialty": "leadership",
+    "country": "oman",
+    "city": "Muscat",
+    "organization": "Cambridge Gulf School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-11",
+    "validThrough": "2026-12-15",
+    "salaryMin": 3500,
+    "salaryMax": 4800,
+    "salaryCurrency": "OMR",
+    "salaryUnit": "MONTH",
+    "featured": true,
+    "summary": "Lead the primary school of a growing British-curriculum campus in Muscat, shaping vision, culture and outcomes.",
+    "responsibilities": [
+      "Set and deliver the strategic vision for the primary phase.",
+      "Lead teaching and learning, safeguarding and staff development.",
+      "Engage parents and the wider community.",
+      "Ensure compliance with Ministry of Education requirements."
+    ],
+    "requirements": [
+      "Substantial primary leadership experience (Head/Principal/Deputy).",
+      "Recognised leadership qualification (NPQH desirable).",
+      "Track record of school improvement.",
+      "Master's degree preferred; attested qualifications required."
+    ],
+    "benefits": "Senior tax-free package, villa, annual family flights, medical insurance and children's tuition."
+  },
+  {
+    "id": "edu-1010",
+    "title": "Arabic Language Teacher",
+    "specialty": "teaching",
+    "country": "united-arab-emirates",
+    "city": "Dubai",
+    "organization": "Al Noor Academy",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-10",
+    "validThrough": "2026-10-15",
+    "salaryMin": 9000,
+    "salaryMax": 13000,
+    "salaryCurrency": "AED",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Teach Arabic as a first and additional language across primary and secondary, meeting KHDA and MOE requirements.",
+    "responsibilities": [
+      "Plan and deliver Arabic lessons for native and non-native speakers.",
+      "Meet MOE Arabic curriculum and KHDA inspection standards.",
+      "Assess and report on students' language progress.",
+      "Promote Arabic language and culture across the school."
+    ],
+    "requirements": [
+      "Degree in Arabic or education with an Arabic specialism.",
+      "Teaching qualification and classroom experience.",
+      "Native or near-native Arabic fluency.",
+      "UAE Teacher Licence eligibility."
+    ],
+    "benefits": "Tax-free salary, accommodation allowance, annual flights and medical insurance."
+  },
+  {
+    "id": "edu-1011",
+    "title": "Admissions & Registrar Officer",
+    "specialty": "support-admin",
+    "country": "bahrain",
+    "city": "Manama",
+    "organization": "Vision International School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-09",
+    "validThrough": "2026-09-30",
+    "salaryMin": 550,
+    "salaryMax": 750,
+    "salaryCurrency": "BHD",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Manage admissions, enrolment and student records for a busy international school in Manama.",
+    "responsibilities": [
+      "Own the admissions journey from enquiry to enrolment.",
+      "Maintain accurate student records and the school MIS.",
+      "Support BQA reporting and ministry data submissions.",
+      "Deliver excellent service to prospective and current families."
+    ],
+    "requirements": [
+      "Bachelor's degree and strong administrative experience.",
+      "Excellent English communication; Arabic an advantage.",
+      "Confident with school MIS/CRM systems.",
+      "Highly organised and detail-oriented."
+    ],
+    "benefits": "Tax-free salary, medical insurance, annual flight and a supportive team environment."
+  },
+  {
+    "id": "edu-1012",
+    "title": "Secondary English Teacher",
+    "specialty": "teaching",
+    "country": "saudi-arabia",
+    "city": "Dammam",
+    "organization": "Falcon British Academy",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-08",
+    "validThrough": "2026-10-31",
+    "salaryMin": 11000,
+    "salaryMax": 15000,
+    "salaryCurrency": "SAR",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Teach English Language and Literature to IGCSE and A-Level at a British-curriculum school in Dammam.",
+    "responsibilities": [
+      "Deliver inspiring English lessons across KS3–KS5.",
+      "Prepare students for IGCSE and A-Level examinations.",
+      "Foster a love of reading and confident communication.",
+      "Contribute to literacy across the curriculum."
+    ],
+    "requirements": [
+      "Degree in English plus a recognised teaching qualification.",
+      "Secondary experience teaching to IGCSE/A-Level.",
+      "Strong subject and exam-board knowledge.",
+      "ETEC licence eligibility; attested degree."
+    ],
+    "benefits": "Tax-free salary, housing allowance, annual airfare, medical cover and gratuity."
+  },
+  {
+    "id": "edu-1013",
+    "title": "PE & Games Teacher",
+    "specialty": "teaching",
+    "country": "united-arab-emirates",
+    "city": "Al Ain",
+    "organization": "Gulf International School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "FULL_TIME",
+    "datePosted": "2026-07-07",
+    "validThrough": "2026-10-15",
+    "salaryMin": 9500,
+    "salaryMax": 13500,
+    "salaryCurrency": "AED",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Lead physical education and competitive sport across primary and secondary at an ADEK-approved school in Al Ain.",
+    "responsibilities": [
+      "Plan and deliver a broad, inclusive PE curriculum.",
+      "Coach school teams and organise fixtures and events.",
+      "Promote health, wellbeing and an active lifestyle.",
+      "Manage sports facilities and equipment safely."
+    ],
+    "requirements": [
+      "PE teaching qualification and classroom experience.",
+      "Coaching qualifications and experience desirable.",
+      "Energetic, organised and a strong role model.",
+      "UAE Teacher Licence eligibility."
+    ],
+    "benefits": "Tax-free salary, accommodation allowance, annual flights and medical insurance."
+  },
+  {
+    "id": "edu-1014",
+    "title": "Educational Psychologist (Part-time)",
+    "specialty": "special-education",
+    "country": "qatar",
+    "city": "Doha",
+    "organization": "Cambridge Gulf School",
+    "organizationUrl": "https://eduenlist.com/employers",
+    "employmentType": "PART_TIME",
+    "datePosted": "2026-07-06",
+    "validThrough": "2026-11-30",
+    "salaryMin": 8000,
+    "salaryMax": 12000,
+    "salaryCurrency": "QAR",
+    "salaryUnit": "MONTH",
+    "featured": false,
+    "summary": "Provide psychological assessment and support to students and the inclusion team, two to three days per week, in Doha.",
+    "responsibilities": [
+      "Carry out cognitive and diagnostic assessments.",
+      "Advise on interventions, IEPs and access arrangements.",
+      "Support students' emotional wellbeing and behaviour.",
+      "Train staff and work with families and external specialists."
+    ],
+    "requirements": [
+      "Master's/Doctorate in Educational or Child Psychology.",
+      "Registration with a recognised professional body.",
+      "Experience in a school or clinical setting.",
+      "Attested qualifications for MOEHE approval."
+    ],
+    "benefits": "Competitive tax-free rate, flexible schedule, medical insurance and a collaborative inclusion team."
+  }
+]
